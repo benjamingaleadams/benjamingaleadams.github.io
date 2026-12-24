@@ -118,4 +118,40 @@ nav{gap:0 14px;font-size:14px}
 .bio img{max-width:280px}
 footer{display:grid}
 }
+/* tablets, laptops and desktops. Phones (760px and under) don't use anything here. */
+@media(min-width:761px){
+body{font-size:17px}
+nav{gap:0 26px;font-size:16px}
+.front{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:0 32px}
+.front .name{font-size:clamp(68px,7.6vw,112px);letter-spacing:-.05em;padding:22px 0 16px;margin-left:-.04em}
+.front nav{border-top:0}
+.inner .name{font-size:25px;padding:14px 0 11px}
+main>h1{font-size:clamp(42px,4.4vw,62px);letter-spacing:-.035em;padding-top:clamp(24px,2.6vw,38px)}
+h2{font-size:clamp(23px,1.9vw,27px)}
+.intro{font-size:clamp(19px,1.55vw,22px);line-height:1.45;padding:16px 0 30px}
+/* photos and graphics are sized to fit the height of the screen */
+.open{grid-template-columns:auto minmax(0,1fr);padding:22px 0 44px}
+.open img{width:clamp(340px,min(48vw,(100svh - 215px)*1.09),660px)}
+.sec{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(24px,4vw,56px);padding:20px 0 52px;align-items:start}
+.sec>*{grid-column:2}
+.sec>.card{grid-column:1;grid-row:1/span 9;display:block;padding:0}
+.card h2{font-size:clamp(28px,3vw,42px);letter-spacing:-.03em}
+.card p{padding-top:12px}
+.sec h3,.video h3,.lead h3{font-size:21px;padding:12px 0 3px}
+.map h3{font-size:clamp(23px,2vw,28px)}
+.lead{gap:clamp(18px,2vw,28px);max-width:860px}
+.videos{gap:clamp(18px,2vw,28px)}
+main>.map{padding-bottom:32px}
+main>.map h3{padding:16px 0 4px}
+main>.map img,main>.art img{max-height:max(360px,58svh);object-fit:cover}
+.item{grid-template-columns:auto minmax(0,1fr);gap:24px clamp(28px,4vw,60px)}
+.item>.art{width:clamp(320px,min(44vw,(100svh - 130px)*.785),560px)}
+.item .cap{max-width:620px}
+.item h1{font-size:clamp(36px,3.4vw,48px);letter-spacing:-.035em}
+.stand{font-size:20px}
+.part p{font-size:18px}
+.wide h2{font-size:clamp(28px,3vw,42px)}
+footer{padding:18px 0 44px;font-size:16px}
+footer .big{font-size:26px}
+}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
