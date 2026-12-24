@@ -38,7 +38,7 @@ main>h1{font-size:clamp(44px,8vw,104px);font-weight:900;letter-spacing:-.045em;p
 .card{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:8px clamp(20px,4vw,56px);padding-bottom:clamp(20px,2.6vw,34px)}
 .card h2{font-size:clamp(34px,5vw,64px);letter-spacing:-.035em}
 .card a{color:inherit;text-decoration:none}.card p{padding-top:.5em}
-.sec h3,.video h3{font-size:clamp(20px,2vw,26px);line-height:1.15;padding:14px 0 4px}
+.sec h3,.video h3,.lead h3{font-size:clamp(20px,2vw,26px);line-height:1.15;padding:14px 0 4px}
 .lead{display:grid;grid-template-columns:minmax(0,.7727fr) minmax(0,.8fr);gap:clamp(16px,2.5vw,36px)}
 .work:only-child{grid-column:1/-1;max-width:560px}
 .work,.map{display:block;color:inherit;text-decoration:none}
@@ -84,6 +84,25 @@ figcaption{font-size:16px;line-height:1.5;padding-top:12px}
 .go{display:inline-block;font:700 17px/1 var(--sans);background:var(--blue);color:#fff;text-decoration:none;padding:15px 20px}
 .go:hover{background:var(--ink)}
 
+/* one page per piece */
+.back{font:600 16px/1.4 var(--sans);padding-top:clamp(18px,2.4vw,28px)}
+.back a::before{content:"\2190  "}
+.item{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(20px,4vw,56px);padding:18px 0 24px;align-items:start}
+.item h1{font-size:clamp(40px,5vw,68px);font-weight:900;letter-spacing:-.04em}
+.item h2{padding-top:14px}
+.stand{font-size:clamp(20px,1.8vw,23px);line-height:1.42}
+.soon{color:var(--soft);font-style:italic}
+.fields{margin:18px 0 0;border-top:1px solid var(--hair);font:400 16px/1.5 var(--sans)}
+.fields div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:4px 16px;border-bottom:1px solid var(--hair);padding:10px 0}
+.fields dt{color:var(--soft)}.fields dd{margin:0;font-weight:600}
+.next{font:600 16px/1.4 var(--sans);padding-top:20px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 32px;padding-bottom:28px}
+.top .intro{padding-bottom:16px;flex:1 1 420px}
+.part{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px clamp(20px,4vw,56px);border-top:3px solid var(--rule);padding:20px 0 clamp(28px,3.4vw,48px)}
+.part p{font-size:clamp(18px,1.6vw,21px)}.part p+p{padding-top:14px}
+.fields+.part{margin-top:clamp(28px,4vw,56px)}
+h1+.lead,.intro+.lead{padding-bottom:40px}
+
 footer{border-top:3px solid var(--rule);margin-top:clamp(40px,5vw,72px);padding:18px 0 56px;display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline;font:500 17px/1.5 var(--sans)}
 footer .big{flex:1 1 260px;font-size:clamp(24px,2.6vw,34px)}
 footer a{overflow-wrap:anywhere}
@@ -91,7 +110,7 @@ footer a{overflow-wrap:anywhere}
 @media(max-width:760px){
 body{font-size:17px}
 nav{gap:0 14px;font-size:14px}
-.card,.videos,.piece,.cols,.three,.open,.bio,.jobs li{grid-template-columns:1fr}
+.card,.videos,.piece,.cols,.three,.open,.bio,.jobs li,.item,.part{grid-template-columns:1fr}
 .flow{grid-template-columns:1fr}.flow li{margin:-2px 0 0}
 .flow li+li::before{left:24px;top:-9px;transform:rotate(135deg)}
 .lead{gap:14px}.work p{font-size:14px}
